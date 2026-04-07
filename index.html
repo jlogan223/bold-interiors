@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Bold Interiors UK — Pinterest Home Design Curator</title>
+<meta name="description" content="Bold Interiors UK curates maximalist home interiors content on Pinterest. Daily product pins, board inspiration and design ideas for the UK home."/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#1a1208;--paper:#f7f2eb;--warm:#c4622d;--warm-light:#f0ddd0;
+  --mid:#6b5a4e;--light:#e8ddd4;
+}
+body{background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif;font-size:16px;line-height:1.6}
+a{color:var(--warm);text-decoration:none}
+a:hover{text-decoration:underline}
+
+/* HERO */
+.hero{
+  background:var(--ink);
+  padding:0;
+  position:relative;
+  overflow:hidden;
+  min-height:100vh;
+  display:flex;flex-direction:column;
+}
+.hero-texture{
+  position:absolute;inset:0;
+  background-image:
+    repeating-linear-gradient(45deg,rgba(196,98,45,0.04) 0px,rgba(196,98,45,0.04) 1px,transparent 1px,transparent 40px),
+    repeating-linear-gradient(-45deg,rgba(196,98,45,0.04) 0px,rgba(196,98,45,0.04) 1px,transparent 1px,transparent 40px);
+}
+.hero-top{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:28px 48px;
+  border-bottom:1px solid rgba(255,255,255,0.08);
+  position:relative;z-index:1;
+}
+.logo{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;color:#fff;letter-spacing:0.5px}
+.logo span{color:var(--warm)}
+.nav-link{font-size:13px;color:rgba(255,255,255,0.5);font-weight:400;letter-spacing:1.5px;text-transform:uppercase}
+.hero-body{
+  flex:1;display:flex;align-items:center;
+  padding:80px 48px;
+  position:relative;z-index:1;
+}
+.hero-content{max-width:680px}
+.hero-label{
+  font-size:11px;letter-spacing:3px;text-transform:uppercase;
+  color:var(--warm);font-weight:500;margin-bottom:24px;
+  display:flex;align-items:center;gap:10px;
+}
+.hero-label::before{content:'';display:block;width:32px;height:1px;background:var(--warm)}
+.hero-h1{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(52px,7vw,88px);
+  line-height:1.0;
+  color:#fff;
+  font-weight:600;
+  margin-bottom:28px;
+  letter-spacing:-1px;
+}
+.hero-h1 em{font-style:italic;color:var(--warm)}
+.hero-p{
+  font-size:17px;color:rgba(255,255,255,0.6);
+  line-height:1.7;max-width:520px;margin-bottom:36px;font-weight:300;
+}
+.hero-stats{
+  display:flex;gap:40px;flex-wrap:wrap;
+  padding-top:32px;
+  border-top:1px solid rgba(255,255,255,0.1);
+}
+.stat-val{font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:600;color:#fff;line-height:1}
+.stat-lbl{font-size:12px;color:rgba(255,255,255,0.4);letter-spacing:1px;text-transform:uppercase;margin-top:4px}
+
+/* SECTIONS */
+.section{padding:80px 48px}
+.section-inner{max-width:960px;margin:0 auto}
+.section-label{
+  font-size:11px;letter-spacing:3px;text-transform:uppercase;
+  color:var(--warm);font-weight:500;margin-bottom:16px;
+}
+.section-h2{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(36px,4vw,52px);
+  font-weight:600;line-height:1.1;
+  margin-bottom:20px;
+  color:var(--ink);
+}
+.section-p{font-size:16px;color:var(--mid);line-height:1.8;max-width:620px}
+
+/* CONTENT GRID */
+.content-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:2px;margin-top:48px;
+}
+.content-card{
+  background:var(--ink);padding:36px 32px;
+  position:relative;overflow:hidden;
+}
+.content-card::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:3px;
+  background:var(--warm);
+}
+.card-num{
+  font-family:'Cormorant Garamond',serif;
+  font-size:64px;font-weight:600;
+  color:rgba(255,255,255,0.06);
+  line-height:1;margin-bottom:-16px;
+}
+.card-title{
+  font-family:'Cormorant Garamond',serif;
+  font-size:22px;font-weight:600;color:#fff;
+  margin-bottom:10px;
+}
+.card-text{font-size:14px;color:rgba(255,255,255,0.5);line-height:1.7}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;margin-top:56px}
+.about-text p{font-size:16px;color:var(--mid);line-height:1.8;margin-bottom:16px}
+.about-aside{background:var(--warm-light);padding:40px;border-left:4px solid var(--warm)}
+.aside-title{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;margin-bottom:16px;color:var(--ink)}
+.aside-item{display:flex;gap:12px;margin-bottom:12px;font-size:14px;color:var(--mid);align-items:flex-start}
+.aside-bullet{color:var(--warm);font-size:18px;line-height:1.2;flex-shrink:0}
+
+/* DISCLOSURE */
+.disclosure{
+  background:var(--light);
+  padding:48px;
+  border-top:1px solid rgba(0,0,0,0.08);
+}
+.disclosure-inner{max-width:960px;margin:0 auto}
+.disclosure h3{
+  font-family:'Cormorant Garamond',serif;font-size:20px;
+  font-weight:600;margin-bottom:12px;color:var(--ink);
+}
+.disclosure p{font-size:13px;color:var(--mid);line-height:1.7;max-width:700px}
+
+/* FOOTER */
+footer{background:var(--ink);padding:40px 48px;color:rgba(255,255,255,0.4);font-size:13px}
+footer a{color:rgba(255,255,255,0.4)}
+.footer-inner{max-width:960px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+
+@media(max-width:700px){
+  .hero-top,.hero-body,.section{padding-left:24px;padding-right:24px}
+  .about-grid{grid-template-columns:1fr}
+  .footer-inner{flex-direction:column;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="hero-texture"></div>
+  <div class="hero-top">
+    <div class="logo">Bold<span>Interiors</span>UK</div>
+    <span class="nav-link">Pinterest Publisher</span>
+  </div>
+  <div class="hero-body">
+    <div class="hero-content">
+      <div class="hero-label">Pinterest Content Publisher</div>
+      <h1 class="hero-h1">Homes that dare to be <em>different</em></h1>
+      <p class="hero-p">Bold Interiors UK is a Pinterest publishing channel dedicated to maximalist, colour-drenched and design-led home interiors. We curate daily product content for a UK audience who believe their home should make a statement.</p>
+      <div class="hero-stats">
+        <div><div class="stat-val">8+</div><div class="stat-lbl">Pins per day</div></div>
+        <div><div class="stat-val">UK</div><div class="stat-lbl">Audience focus</div></div>
+        <div><div class="stat-val">AWIN</div><div class="stat-lbl">Affiliate network</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section class="section">
+  <div class="section-inner">
+    <div class="section-label">What We Publish</div>
+    <h2 class="section-h2">Daily Pinterest content across five core categories</h2>
+    <p class="section-p">Every pin links directly to a UK-stocked product from an approved affiliate merchant. All content is original, AI-assisted and carries full #ad disclosure on every post.</p>
+    <div class="content-grid">
+      <div class="content-card">
+        <div class="card-num">01</div>
+        <div class="card-title">Statement Seating</div>
+        <div class="card-text">Velvet armchairs, sculptural sofas and accent pieces that anchor a room with personality and colour.</div>
+      </div>
+      <div class="content-card">
+        <div class="card-num">02</div>
+        <div class="card-title">Colour-Drenched Rooms</div>
+        <div class="card-text">Dark walls, rich tones, bold wallpaper and the products that make maximalist interiors work in real homes.</div>
+      </div>
+      <div class="content-card">
+        <div class="card-num">03</div>
+        <div class="card-title">Statement Lighting</div>
+        <div class="card-text">Sculptural pendants, oversized floor lamps and table lights that function as art pieces as much as illumination.</div>
+      </div>
+      <div class="content-card">
+        <div class="card-num">04</div>
+        <div class="card-title">The Bold Bedroom</div>
+        <div class="card-text">Upholstered headboards, layered textiles, dramatic colour palettes and bedding worth waking up to.</div>
+      </div>
+      <div class="content-card">
+        <div class="card-num">05</div>
+        <div class="card-title">Outdoor Living</div>
+        <div class="card-text">Garden furniture, fire pits and outdoor spaces designed with the same bold energy as the interiors we love.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--warm-light)">
+  <div class="section-inner">
+    <div class="section-label">About This Channel</div>
+    <h2 class="section-h2">A Pinterest publisher for the UK home interiors market</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>Bold Interiors UK is a dedicated Pinterest Business account publishing daily home interiors content to a UK audience. The channel focuses specifically on bold, maximalist and design-led aesthetics — an underserved corner of the home interiors space where audiences are highly engaged and purchase intent is strong.</p>
+        <p>We publish product pins that link directly to UK-stocked merchant inventory. Each pin is individually researched, written and formatted according to Pinterest best practices, with full affiliate disclosure on every piece of content.</p>
+        <p>The channel is operated by a UK Ltd company and all affiliate activity is managed through AWIN.</p>
+      </div>
+      <div class="about-aside">
+        <div class="aside-title">Publisher Details</div>
+        <div class="aside-item"><span class="aside-bullet">→</span>Pinterest Business Account: Bold Interiors UK</div>
+        <div class="aside-item"><span class="aside-bullet">→</span>Platform: Pinterest (primary)</div>
+        <div class="aside-item"><span class="aside-bullet">→</span>Audience: UK home interiors, 25–45, design-conscious</div>
+        <div class="aside-item"><span class="aside-bullet">→</span>Content type: Product pins, board curation</div>
+        <div class="aside-item"><span class="aside-bullet">→</span>Posting frequency: 8 pins per day</div>
+        <div class="aside-item"><span class="aside-bullet">→</span>Affiliate network: AWIN affiliate network</div>
+        <div class="aside-item"><span class="aside-bullet">→</span>Disclosure: #ad on every post, ASA compliant</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="disclosure">
+  <div class="disclosure-inner">
+    <h3>Affiliate Disclosure</h3>
+    <p>Bold Interiors UK participates in affiliate marketing programmes including the AWIN affiliate network. This means we earn a small commission when readers purchase products through links featured in our Pinterest content, at no extra cost to the buyer. All affiliate posts are clearly marked with #ad and #affiliate. We only feature products from approved merchant partners and never fabricate product information.</p>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div>© 2026 Bold Interiors UK — Operated by a UK Ltd Company · </div>
+    <div><a href="https://jlogan223.github.io/affiliatestudio-app/privacy.html">Privacy Policy</a></div>
+  </div>
+</footer>
+
+</body>
+</html>
